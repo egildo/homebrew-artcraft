@@ -1,6 +1,6 @@
 cask "photocraft-cli" do
-  version "0.23.1"
-  sha256 "a6ecdc6d4add02881642bda0a0b191b4974118651f2ec5641dc71b2c3ff4b752"
+  version "0.24.6"
+  sha256 "5550efeeae6c8998746de67816a5ad5d350a0ac9db20456f6da773810fbf530a"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/photocraft/releases/download/v#{version}/photocraft-cli-#{version}-macos-universal.zip"

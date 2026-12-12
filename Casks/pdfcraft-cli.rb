@@ -1,6 +1,6 @@
 cask "pdfcraft-cli" do
-  version "0.21.1"
-  sha256 "337a9f644744b57e10de41c57366e53c5ccf8840a4d5dc7322b17b9b83fdc2fa"
+  version "0.23.2"
+  sha256 "f071830bfe1db6511787296131abba08a6ba450a1871da2c10fe7b6377141bf4"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/pdfcraft/releases/download/v#{version}/pdfcraft-cli-#{version}-macos-universal.zip"

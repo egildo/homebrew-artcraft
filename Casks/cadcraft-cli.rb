@@ -1,6 +1,6 @@
 cask "cadcraft-cli" do
-  version "0.20.1"
-  sha256 "2754055a4f318d028fb9cc7aac0a98987d21c2b5c20f079ca2feb1469f28fb3b"
+  version "0.21.0"
+  sha256 "18419d96cc384c04c1939c35e3e73fd1958f195440a36d67004469122ff4b202"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/cadcraft/releases/download/v#{version}/cadcraft-cli-#{version}-macos-universal.zip"

@@ -1,6 +1,6 @@
 cask "effectcraft-cli" do
-  version "0.24.1"
-  sha256 "2781eda194372ad47f4c0c7df8b1d38501a3e90bb499282f57e9598a85958673"
+  version "0.26.0"
+  sha256 "07bab56824ada3801cefee396beb901b275196fcbe9da80dc967744dc1703a90"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/effectcraft/releases/download/v#{version}/effectcraft-cli-#{version}-macos-universal.zip"

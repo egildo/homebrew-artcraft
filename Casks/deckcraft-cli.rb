@@ -1,6 +1,6 @@
 cask "deckcraft-cli" do
-  version "0.18.1"
-  sha256 "10992f73c88a4c0361dd0fec3a4d7490731ffb3ea9658ee2274b396e3341af00"
+  version "0.20.0"
+  sha256 "bf4bbf5e44cc6f764c6ef8b6c1aad1479e7ea10871177b0aee752aeeec567dc0"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/deckcraft/releases/download/v#{version}/deckcraft-cli-#{version}-macos-universal.zip"

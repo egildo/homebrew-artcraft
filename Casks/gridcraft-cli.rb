@@ -1,6 +1,6 @@
 cask "gridcraft-cli" do
-  version "0.19.1"
-  sha256 "7c2895ebad0bbd92b65c622ba7e22ada56e0498065dfdbd433111ba1e225eb8a"
+  version "0.20.0"
+  sha256 "bc35bdc767ee4e058688d4c96b70946163bfb2ed5aea009af6d9521d2b14f9cd"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/gridcraft/releases/download/v#{version}/gridcraft-cli-#{version}-macos-universal.zip"

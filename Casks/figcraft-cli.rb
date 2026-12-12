@@ -1,6 +1,6 @@
 cask "figcraft-cli" do
-  version "0.18.1"
-  sha256 "87efbca334e0925fce328ede159faef2df781b2a167d573888044127bfd4b0de"
+  version "0.20.0"
+  sha256 "18afa7cce8e246f7c4e243cb190f4238d6cf29cb74e49a9e9dde4afad6e589bd"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/figcraft/releases/download/v#{version}/figcraft-cli-#{version}-macos-universal.zip"

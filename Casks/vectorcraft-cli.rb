@@ -1,6 +1,6 @@
 cask "vectorcraft-cli" do
-  version "0.24.1"
-  sha256 "7f0c8261e5c831d9681e48272f9ba73bf8702dbf6ceb84f98177c7c007faddf2"
+  version "0.25.3"
+  sha256 "b5ade5891b24b27aed8a4f854d8a06fe95c24c2031d334a6e579f82bd0fc3631"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/vectorcraft/releases/download/v#{version}/vectorcraft-cli-#{version}-macos-universal.zip"

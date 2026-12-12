@@ -1,6 +1,6 @@
 cask "designcraft-cli" do
-  version "0.20.1"
-  sha256 "a178783b31e1af48f7af2b516568ec85537a484dfbcc5057b0f03cadee90c0ab"
+  version "0.22.0"
+  sha256 "f960151bfabac87b6aa413a7ebe92722127db3c9ce2d02b2b6353627ef0e5680"
 
   # Upstream's own notarised build; this tap only points at it.
   url "https://github.com/storytold/designcraft/releases/download/v#{version}/designcraft-cli-#{version}-macos-universal.zip"
